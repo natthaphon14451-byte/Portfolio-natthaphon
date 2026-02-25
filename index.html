@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Natthaphon Buran | Portfolio</title>
+    <!-- Google Fonts: Inter for clean typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Typed.js for typing animation -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Ambient Background Orbs -->
+    <div class="ambient-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">Portfolio<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active" data-i18n="nav-home">หน้าหลัก</a></li>
+                <li><a href="#about" data-i18n="nav-about">เกี่ยวกับฉัน</a></li>
+                <li><a href="#education" data-i18n="nav-edu">การศึกษา</a></li>
+                <li><a href="#skills" data-i18n="nav-skills">ทักษะ</a></li>
+                <li><a href="#workings" data-i18n="nav-work">ผลงาน</a></li>
+                <li><a href="#contact" data-i18n="nav-contact">ติดต่อ</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="lang-toggle" class="lang-btn" aria-label="Toggle Language">
+                    <span class="lang-text"
+                        style="font-weight: 600; font-size: 1rem; color: var(--text-main);">EN</span>
+                </button>
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Secton -->
+    <header id="home" class="hero section">
+        <div class="container hero-container grid-2-col">
+            <div class="hero-content reveal-left">
+                <p class="greeting" data-i18n="hero-greet">สวัสดีครับ, ผมชื่อ</p>
+                <h1 class="name" data-i18n="hero-name">ณัฐพล บุราณ</h1>
+                <p class="role"><span id="typed-role"></span></p>
+                <p class="description" data-i18n="hero-desc">
+                    มีความสามารถรอบด้าน เรียนรู้เร็ว
+                    มีความกระตือรือร้นที่จะนำทักษะมาใช้ในบทบาททางเทคโนโลยีต่างๆ
+                    เพื่อขับเคลื่อนนวัตกรรมในสภาพแวดล้อมการทำงานทุกรูปแบบ
+                </p>
+                <div class="hero-cta">
+                    <a href="RESUME.png" class="btn btn-primary" target="_blank" data-i18n="btn-resume">ดูเรซูเม่</a>
+                    <a href="#contact" class="btn btn-secondary" data-i18n="btn-contact">ติดต่อฉัน</a>
+                </div>
+            </div>
+            <div class="hero-image reveal-right">
+                <div class="image-wrapper">
+                    <img src="Proflie.png" alt="Profile" id="profile-img">
+                    <div class="bg-shape"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About & Experience Section -->
+    <section id="about" class="about section bg-light">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2 data-i18n="about-title">โปรไฟล์ & ประสบการณ์</h2>
+                <div class="line"></div>
+                <p data-i18n="about-sub">ข้อมูลส่วนตัว ประสบการณ์การทำงาน และเป้าหมายของฉัน</p>
+            </div>
+
+            <div class="experience-grid reveal-up">
+                <div class="about-text">
+                    <h3 data-i18n="about-me-title">เกี่ยวกับฉัน</h3>
+                    <p data-i18n="about-me-desc">
+                        ผมชื่อ นายณัฐพล บุราณ อายุ 22 นักศึกษาชั้นปีที่ 3 สาขาเทคโนโลยีสารสนเทศและการสื่อสาร
+                        มหาวิทยาลัยศรีปทุม เป็นคนที่มีความสามารถรอบด้าน เรียนรู้เร็ว
+                        และมีความเชี่ยวชาญด้านการเขียนโปรแกรม
+                        มีความกระตือรือร้นที่จะนำทักษะของตนไปใช้ในบทบาททางเทคโนโลยีต่างๆ
+                        และมุ่งมั่นที่จะขับเคลื่อนนวัตกรรมในสภาพแวดล้อมการทำงานทุกรูปแบบ
+                    </p>
+                    <br>
+                    <h3 data-i18n="future-title">เป้าหมายอนาคต</h3>
+                    <p data-i18n="future-desc">
+                        ผมอยากนำทักษะที่เรียนรู้และประสบการณ์นำมาใช้ทำอาชีพ
+                        เพื่อต่อยอดความมุ่งมั่นและหลงใหลในการประยุกต์ใช้ พร้อมเรียนรู้เทคโนโลยีใหม่ๆ
+                        เพื่อความสร้างสรรค์ให้มีประสิทธิภาพในการตอบโจทย์ของเป้าหมายให้สำเร็จ
+                    </p>
+                </div>
+
+                <div class="experience-list">
+                    <h1 data-i18n="exp-title">ประสบการณ์การทำงาน</h1>
+                    <div class="exp-box">
+                        <h4 data-i18n="exp-1-title"><br>Staff ขายของ แบรนด์ Adidas</h4>
+                        <ul>
+                            <li data-i18n="exp-1-li1">การขายให้ลูกค้า</li>
+                            <li data-i18n="exp-1-li2">จัดสต็อกสินค้า</li>
+                        </ul>
+                    </div>
+                    <div class="exp-box">
+                        <h4 data-i18n="exp-2-title">Staff นักศึกษาเอเชียนเกมส์</h4>
+                        <ul>
+                            <li data-i18n="exp-2-li1">ดูแลอำนวยความสะดวกนักกีฬาเอเชียนเกมส์</li>
+                        </ul>
+                    </div>
+                    <div class="exp-box">
+                        <h4 data-i18n="exp-3-title">พนักงาน Texas Chicken</h4>
+                        <ul>
+                            <li data-i18n="exp-3-li1">ทำอาหารให้ลูกค้าปรับประทาน</li>
+                        </ul>
+                    </div>
+
+                    <h3 style="margin-top: 30px;" data-i18n="interest-title">ตำแหน่งงานที่สนใจ</h3>
+                    <div class="skill-tags" style="margin-top: 15px;">
+                        <span class="tag">Software & Game Development</span>
+                        <span class="tag">IT Compliance & Legal Tech</span>
+                        <span class="tag">Data Analytics & Engineering</span>
+                        <span class="tag">Infrastructure & Security</span>
+                        <span class="tag">Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education section">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2 data-i18n="edu-title">การศึกษา</h2>
+                <div class="line"></div>
+                <p data-i18n="edu-sub">ประวัติการศึกษาและการเรียนรู้</p>
+            </div>
+            <div class="timeline reveal-up">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card card-3d">
+                        <h3 data-i18n="edu-1-name">มหาวิทยาลัยศรีปทุม (SPU)</h3>
+                        <p class="institution" data-i18n="edu-1-desc">คณะเทคโนโลยีสารสนเทศและการสื่อสาร (2566 –
+                            ปัจจุบัน)</p>
+                        <p>GPA: 3.45 / 4.0</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card card-3d">
+                        <h3 data-i18n="edu-2-name">วิทยาลัยเทคโนโลยีสยามบริหารธุรกิจ (SBAC)</h3>
+                        <p class="institution" data-i18n="edu-2-desc">คณะเทคโนโลยีสารสนเทศ (2563 – 2565)</p>
+                        <p>GPA: 3.68 / 4.0</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2 data-i18n="skills-title">ทักษะความสามารถ</h2>
+                <div class="line"></div>
+                <p data-i18n="skills-sub">เครื่องมือ โปรแกรม และภาษาที่ถนัด</p>
+            </div>
+            <div class="skills-container reveal-up">
+
+                <!-- Hard Skills -->
+                <div class="skill-category glass-card card-3d">
+                    <h3 data-i18n="skills-comp"><i class="fas fa-laptop-code"></i> ทักษะด้านคอมพิวเตอร์</h3>
+                    <div class="skill-tags">
+                        <span class="tag">VISUAL STUDIO CODE(, HTML, CSS, JS,)</span>
+                        <span class="tag">AI TOOLS (GEMINI, CHATGPT, ETC)</span>
+                        <span class="tag">MICROSOFT OFFICE(WORD, EXCEL, POWERPOINT)</span>
+                        <span class="tag">GOOGLE ANTIGRAVITY</span>
+                        <span class="tag">PREMIERE PRO</span>
+                        <span class="tag">PHOTOSHOP</span>
+                        <span class="tag">CANVA</span>
+                        <span class="tag">GOOGLE SHEETS</span>
+                        <span class="tag">GOOGLE COLAB</span>
+                        <span class="tag">APP SHEET</span>
+                        <span class="tag">CISCO</span>
+                        <span class="tag">WINDOWS SERVER</span>
+                        <span class="tag">N8N</span>
+
+                    </div>
+                </div>
+
+                <!-- Soft Skills / Programming -->
+                <div class="skill-category glass-card card-3d">
+                    <h3 data-i18n="skills-soft"><i class="fas fa-code"></i> ทักษะด้านบุคคล</h3>
+                    <div class="skill-tags">
+                        <span class="tag" data-i18n="ss-comm">การสื่อสาร</span>
+                        <span class="tag" data-i18n="ss-team">การทำงานเป็นทีม</span>
+                        <span class="tag" data-i18n="ss-prob">การแก้ไขปัญหา</span>
+                        <span class="tag" data-i18n="ss-adapt">การปรับตัว</span>
+                    </div>
+                </div>
+
+                <!-- Languages -->
+                <div class="skill-category glass-card card-3d">
+                    <h3 data-i18n="skills-lang"><i class="fas fa-language"></i> ภาษา</h3>
+                    <div class="language-list">
+                        <div class="lang-item">
+                            <span class="lang-name">ENGLISH</span>
+                            <span class="lang-level">FAIR</span>
+                        </div>
+                        <div class="lang-item">
+                            <span class="lang-name">THAI</span>
+                            <span class="lang-level">FLUENT</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Workings Section -->
+    <section id="workings" class="workings section bg-light">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2 data-i18n="work-title">ผลงานต่างๆ</h2>
+                <div class="line"></div>
+                <p data-i18n="work-sub">โปรเจกต์ที่ผ่านมาและความภูมิใจ</p>
+            </div>
+
+            <div class="portfolio-grid reveal-up text-cards">
+                <!-- Project 1 -->
+                <div class="portfolio-card glass-card card-3d text-only">
+                    <div class="portfolio-info">
+                        <div class="project-header">
+                            <h3 data-i18n="work-1">ระบบถอดข้อความและสรุปเนื้อหา</h3>
+                            <a href="https://drive.google.com/file/d/1nUMzFMTS58DhcQ65ABoZrVySeLatm6Ph/preview"
+                                class="view-btn-text" target="_blank"><i class="fas fa-shield-alt"></i></a>
+                        </div>
+                        <p data-i18n="work-1-desc">ระบบอัตโนมัติที่ออกแบบจากโปรแกรม N8N
+                            เพื่อถอดข้อความจากเสียงและสรุปเนื้อหา</p>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="portfolio-card glass-card card-3d text-only">
+                    <div class="portfolio-info">
+                        <div class="project-header">
+                            <h3 data-i18n="work-2">แอป Contract Management</h3>
+                            <a href="https://drive.google.com/file/d/1MZA-mpqYx32HL44xWR-atrV6JZs3_khK/preview"
+                                class="view-btn-text" target="_blank"><i class="fas fa-mobile-alt"></i></a>
+                        </div>
+                        <p data-i18n="work-2-desc">แอปพลิเคชันสำหรับผู้รับเหมาก่อสร้าง สร้างบน AppSheet
+                            เพื่อบันทึกสัญญาและค่าแรง</p>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="portfolio-card glass-card card-3d text-only">
+                    <div class="portfolio-info">
+                        <div class="project-header">
+                            <h3 data-i18n="work-3">เว็บไซต์ PAPAYA POG & POG SHOP</h3>
+                            <a href="https://spirmx.github.io/PAPAYA-PogPog/index.html" class="view-btn-text"
+                                target="_blank"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                        <p data-i18n="work-3-desc">พัฒนาเว็บไซต์ร้านขายเสื้อผ้าออนไลน์ โดยใช้ HTML, CSS และ JavaScript
+                        </p>
+                    </div>
+                </div>
+                <!-- Project 4 (Certificate) -->
+                <div class="portfolio-card glass-card card-3d text-only">
+                    <div class="portfolio-info">
+                        <div class="project-header">
+                            <h3>Basic Cybersecurity</h3>
+                            <a href="MOAC.png" class="view-btn-text" target="_blank"><i
+                                    class="fas fa-certificate"></i></a>
+                        </div>
+                        <p>ได้รับประกาศนียบัตรการอบรม Basic Cybersecurity จากแพลตฟอร์ม MOOC โดย NCSA Thailand</p>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2 data-i18n="contact-title">ติดต่อ</h2>
+                <div class="line"></div>
+                <p data-i18n="contact-sub">พร้อมร่วมงานและพูดคุยเรื่องโปรเจกต์ใหม่ๆ</p>
+            </div>
+            <div class="contact-content reveal-up">
+                <div class="contact-info center-content">
+                    <div class="contact-items-wrapper">
+                        <div class="contact-item glass-card card-3d">
+                            <div class="icon-box"><i class="fas fa-phone-alt"></i></div>
+                            <div>
+                                <h4 data-i18n="contact-phone">โทรศัพท์</h4>
+                                <p>0849833743</p>
+                            </div>
+                        </div>
+                        <div class="contact-item glass-card card-3d">
+                            <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h4 data-i18n="contact-email">อีเมล</h4>
+                                <p>natthaphon14451@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item glass-card card-3d">
+                            <div class="icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <h4 data-i18n="contact-loc">ที่อยู่</h4>
+                                <p data-i18n="contact-addr">49 ซ.พหลโยธิน 51<br>แขวงอนุสาวรีย์
+                                    เขตบางเขน<br>กรุงเทพมหานคร 10220</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links justify-center">
+                        <a href="https://github.com/natthaphon14451-byte"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/natthaphon-buran-b3ba84290/"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.facebook.com/natthaphonO/"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark">
+        <div class="container">
+            <p>&copy; 2026 NATTHAPHON BURAN. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
